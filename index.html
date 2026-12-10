@@ -158,6 +158,8 @@ select { font: inherit; color: var(--ink); background: var(--surface); border: 1
 .caption { color: var(--muted); font-size: .82rem; margin-top: 6px; }
 .desc { margin-top: 22px; }
 .desc p { margin: 0 0 .8em; max-width: 68ch; }
+.game-video { margin-top: 22px; max-width: 760px; }
+.game-video iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: var(--radius); }
 .install-text { white-space: pre-wrap; overflow-wrap: anywhere; font-size: .95rem; }
 .section-t { font-family: var(--font-display); font-size: 1.15rem; margin: 26px 0 10px; }
 .credits { white-space: pre-line; color: var(--muted); font-size: .95rem; }
@@ -769,6 +771,13 @@ footer p { margin: 0 0 6px; max-width: 80ch; }
   function paras(text) {
     return String(text || "").split(/\n+/).filter(function (s) { return s.trim(); }).map(function (s) { return "<p>" + esc(s) + "</p>"; }).join("");
   }
+  function videoEmbed(g) {
+    var match = String(g.video || "").match(/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/i);
+    if (!match) return "";
+    var origin = window.location.origin;
+    if (!origin || origin === "null") origin = "https://adventurebrew.quest";
+    return '<section class="game-video" aria-label="סרטון מהגרסה העברית"><iframe src="https://www.youtube-nocookie.com/embed/' + match[1] + '?origin=' + encodeURIComponent(origin) + '" title="סרטון מהגרסה העברית של ' + esc(g.he) + '" loading="lazy" referrerpolicy="origin" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></section>';
+  }
   function ext(href, inner, cls) { return '<a class="' + cls + '" href="' + esc(href) + '" target="_blank" rel="noopener">' + inner + "</a>"; }
 
   function patchBox(g) {
@@ -862,7 +871,6 @@ footer p { margin: 0 0 6px; max-width: 80ch; }
 
     var more = "";
     var extraLinks = [];
-    if (g.video) extraLinks.push('<a href="' + esc(g.video) + '" target="_blank" rel="noopener">צפייה בסרטון מהגרסה העברית</a>');
     g.more.forEach(function (m) { extraLinks.push('<a href="' + esc(m.url) + '" target="_blank" rel="noopener" class="ltr">' + esc(m.name) + "</a>"); });
     if (extraLinks.length) more = '<section class="box"><h3>קישורים נוספים</h3><div class="linkrow">' + extraLinks.join("") + "</div></section>";
 
@@ -876,6 +884,7 @@ footer p { margin: 0 0 6px; max-width: 80ch; }
       '<div class="chips">' + chips.join("") + "</div></div>" +
       '<div class="g-body"><div>' + gal +
       '<div class="desc"><h3 class="section-t">על המשחק</h3>' + paras(g.desc) + "</div>" +
+      videoEmbed(g) +
       (g.install ? '<section><h3 class="section-t">הוראות התקנה</h3><div class="install-text">' + linkify(g.install) + "</div></section>" : "") +
       (g.notes ? '<h3 class="section-t">הערות</h3><div class="note">' + linkify(g.notes).replace(/\n/g, "<br>") + "</div>" : "") +
       (g.credits ? '<h3 class="section-t">צוות התרגום</h3><div class="credits">' + esc(g.credits) + "</div>" : "") +
