@@ -25,6 +25,7 @@ window.GAMES.push({
   "notes": "",
   "builtin": false,
   "desc": "אם זה נראה כמו חלום ומרגיש כמו חלום זה חלום. חברים יקרים תכירו את אסתר היקרה, משחק חלומי מבית הרפתקה עברית!\nמתרגמת ראשית: עדי ארמוזה",
+  "install": "1. רכשו והתקינו את המשחק ב-Steam.\n2. הורידו את קובץ התרגום באמצעות כפתור ההורדה והעתיקו אותו לנתיב הבא, תוך דריסת הקובץ הקיים: Steam\\steamapps\\common\\Dear Esther Landmark Edition\\DearEsther_Data\\StreamingAssets.",
   "post": "https://www.facebook.com/groups/hebrewadventure/posts/356509961619773/",
   "inComment": false,
   "full": "אם זה נראה כמו חלום ומרגיש כמו חלום זה חלום. חברים יקרים תכירו את אסתר היקרה, משחק חלומי מבית הרפתקה עברית!\nמתרגמת ראשית: עדי ארמוזה\nהוראות הפעלה:\n1. רכשו את המשחק מכאן:\nhttps://store.steampowered.com/app/520720/Dear_Esther_Landmark_Edition/\n2. הורידו את הקובץ המצורף והעתיקו אותו לנתיב הבא (לדרוס קובץ קיים): Steam\\steamapps\\common\\Dear Esther Landmark Edition\\DearEsther_Data\\StreamingAssets\nhttps://drive.google.com/open",
