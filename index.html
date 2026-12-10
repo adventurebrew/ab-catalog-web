@@ -1,0 +1,748 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><link rel="icon" type="image/png" href="img/hebrewadventurelogo.webp?v=3"></head><body>
+<meta charset="utf-8">
+<title>קטלוג הרפתקה עברית</title>
+
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Suez+One&display=swap">
+<style>
+/* Layout: a catalog shelf with a sticky search/filter bar, responsive game-card grid,
+   and game details routed by #gNNN. */
+:root {
+  --bg: #eaf0f1;          /* sea mist */
+  --surface: #ffffff;
+  --surface-2: #f4f7f8;
+  --ink: #13212b;         /* deep navy ink */
+  --muted: #566a76;
+  --line: #d2dce0;
+  --gold: #d9951c;        /* treasure gold */
+  --gold-ink: #1c1204;
+  --gold-soft: #f6e6c4;
+  --sea: #0e6670;         /* lagoon teal */
+  --sea-soft: #d8ecee;
+  --panel: #14232e;       /* verb panel, same in both themes */
+  --panel-ink: #6fa8b3;
+  --panel-hi: #f3c55a;
+  --placeholder: #1d3644;
+  --placeholder-ink: #f3c55a;
+  --shadow: 0 1px 2px rgba(19, 33, 43, .08), 0 8px 24px rgba(19, 33, 43, .08);
+  --scrim: rgba(10, 20, 27, .62);
+  --font-display: "Suez One", "Frank Ruhl Libre", Georgia, serif;
+  --font-body: "Assistant", "Segoe UI", Arial, sans-serif;
+  --radius: 10px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0c161e; --surface: #13212b; --surface-2: #182a36; --ink: #e4ecf0; --muted: #93a9b6;
+    --line: #243a49; --gold: #e9ad3e; --gold-ink: #1c1204; --gold-soft: #3a2c12; --sea: #5bb7c0;
+    --sea-soft: #16343b; --panel: #0a1319; --panel-ink: #5f97a2; --panel-hi: #f3c55a;
+    --placeholder: #173040; --placeholder-ink: #f3c55a;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 10px 28px rgba(0, 0, 0, .35); --scrim: rgba(0, 0, 0, .7);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0c161e; --surface: #13212b; --surface-2: #182a36; --ink: #e4ecf0; --muted: #93a9b6;
+  --line: #243a49; --gold: #e9ad3e; --gold-ink: #1c1204; --gold-soft: #3a2c12; --sea: #5bb7c0;
+  --sea-soft: #16343b; --panel: #0a1319; --panel-ink: #5f97a2; --panel-hi: #f3c55a;
+  --placeholder: #173040; --placeholder-ink: #f3c55a;
+  --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 10px 28px rgba(0, 0, 0, .35); --scrim: rgba(0, 0, 0, .7);
+  color-scheme: dark;
+}
+
+:root.a11y-high-contrast {
+  --bg: #fff; --surface: #fff; --surface-2: #fff; --ink: #000; --muted: #222; --line: #000;
+  --gold: #ff0; --gold-ink: #000; --gold-soft: #ff0; --sea: #0033a0; --sea-soft: #fff;
+  --panel: #000; --panel-ink: #fff; --panel-hi: #ff0; --placeholder: #000; --placeholder-ink: #ff0;
+  --shadow: 0 0 0 1px #000; --scrim: rgba(0, 0, 0, .8);
+  color-scheme: light;
+}
+html { font-size: var(--a11y-font-size, 100%); }
+body { background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 1rem; line-height: 1.6; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.app { direction: rtl; }
+.wrap { max-width: 1240px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+a { color: var(--sea); }
+:root.a11y-underline-links a { text-decoration: underline !important; text-decoration-thickness: 2px; text-underline-offset: 2px; }
+:root.a11y-reduce-motion *, :root.a11y-reduce-motion *::before, :root.a11y-reduce-motion *::after {
+  scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important;
+}
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; border-radius: 4px; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 400; text-wrap: balance; margin: 0; line-height: 1.2; }
+.ltr { direction: ltr; unicode-bidi: isolate; }
+
+/* ---------- header ---------- */
+.masthead { padding-block: 40px 20px; }
+.masthead > div { text-align: center; }
+.masthead-brand { display: flex; align-items: center; justify-content: center; gap: 12px; }
+.masthead-logo { display: block; flex: 0 0 120px; width: 120px; height: 120px; object-fit: cover; }
+.masthead h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); letter-spacing: -.01em; }
+.masthead h1 span { color: var(--gold); }
+.lede { margin: 10px auto 0; color: var(--muted); max-width: 60ch; font-size: 1.08rem; }
+.tally { display: flex; justify-content: center; gap: 22px; color: var(--muted); font-size: .95rem; margin-top: 14px; flex-wrap: wrap; }
+.tally b { color: var(--ink); font-variant-numeric: tabular-nums; font-weight: 800; }
+
+/* sticky toolbar */
+.toolbar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); padding-block: 12px; border-bottom: 1px solid var(--line); }
+.tools { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.search { flex: 1 1 260px; position: relative; min-width: 0; }
+.search input { width: 100%; box-sizing: border-box; font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 10px 42px 10px 16px; }
+.search svg { position: absolute; inset-inline-start: 14px; top: 50%; transform: translateY(-50%); width: 18px; height: 18px; color: var(--muted); }
+select { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 9px 14px; max-width: 100%; }
+.btn-reset { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 9px 14px; cursor: pointer; white-space: nowrap; }
+.btn-reset:hover { border-color: var(--sea); color: var(--sea); }
+.count { color: var(--muted); font-size: .92rem; font-variant-numeric: tabular-nums; margin-inline-start: auto; }
+
+/* ---------- grid ---------- */
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 248px), 1fr)); gap: 22px 18px; padding-block: 22px 40px; }
+.card { display: flex; flex-direction: column; text-decoration: none; color: inherit; background: var(--surface); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); transition: transform .18s ease, box-shadow .18s ease; min-width: 0; }
+.card:hover { transform: translateY(-3px); }
+.shot { position: relative; aspect-ratio: 16 / 10; background: var(--placeholder); overflow: hidden; }
+.shot img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ph { position: absolute; inset: 0; display: grid; place-items: center; padding: 16px; text-align: center; color: var(--placeholder-ink); font-family: var(--font-display); font-size: 1.35rem; line-height: 1.25;
+  background-image: repeating-linear-gradient(0deg, transparent 0 3px, rgba(255,255,255,.035) 3px 4px); }
+.flags { position: absolute; inset-block-start: 10px; inset-inline-start: 10px; display: flex; gap: 6px; flex-wrap: wrap; }
+.flag { font-size: .74rem; font-weight: 700; background: var(--gold); color: var(--gold-ink); padding: 2px 9px; border-radius: 999px; }
+.cbody { padding: 12px 14px 14px; display: grid; gap: 2px; }
+.cbody h3 { font-size: 1.18rem; }
+.cbody .en { color: var(--muted); font-size: .86rem; margin: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cbody .meta { color: var(--muted); font-size: .86rem; margin: 4px 0 0; font-variant-numeric: tabular-nums; }
+.empty { grid-column: 1 / -1; text-align: center; padding: 60px 0; color: var(--muted); }
+.empty h3 { color: var(--ink); margin-bottom: 6px; }
+
+/* ---------- game sheet ---------- */
+.scrim { position: fixed; inset: 0; background: var(--scrim); z-index: 20; }
+.sheet { position: fixed; z-index: 21; inset: max(24px, env(safe-area-inset-top, 0px)) 0 0; margin: 0 auto; max-width: 1040px; background: var(--bg); border-radius: 16px 16px 0 0; overflow-y: auto; overscroll-behavior: contain; box-shadow: var(--shadow); direction: rtl; }
+.sheet-in { padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); padding-block: 0 calc(40px + env(safe-area-inset-bottom, 0px)); }
+.sheet-bar { position: sticky; top: 0; z-index: 2; background: var(--bg); display: flex; align-items: center; gap: 8px; padding-block: 12px; border-bottom: 1px solid var(--line); }
+.sheet-bar .crumb { color: var(--muted); font-size: .9rem; margin-inline-end: auto; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.btn-ghost { font: inherit; font-size: .92rem; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; cursor: pointer; white-space: nowrap; }
+.btn-ghost:hover { border-color: var(--sea); }
+.btn-ghost:disabled { opacity: .4; cursor: default; }
+.back-to-top { position: fixed; inset-inline-end: max(16px, env(safe-area-inset-right, 0px)); bottom: max(72px, calc(env(safe-area-inset-bottom, 0px) + 56px)); z-index: 8; box-shadow: var(--shadow); }
+.accessibility-toggle { position: fixed; inset-inline-end: max(16px, env(safe-area-inset-right, 0px)); bottom: max(16px, env(safe-area-inset-bottom, 0px)); z-index: 8; box-shadow: var(--shadow); }
+.accessibility-panel { position: fixed; inset-inline-end: max(16px, env(safe-area-inset-right, 0px)); bottom: max(72px, calc(env(safe-area-inset-bottom, 0px) + 56px)); z-index: 9; width: min(320px, calc(100vw - 32px)); max-height: calc(100vh - 112px); overflow: auto; box-sizing: border-box; padding: 16px; background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
+.accessibility-panel header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+.accessibility-panel h2 { font-size: 1.15rem; }
+.accessibility-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.accessibility-actions .a11y-action { font: inherit; color: var(--ink); background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; cursor: pointer; }
+.accessibility-actions .a11y-action:hover, .accessibility-actions .a11y-action[aria-pressed="true"] { border-color: var(--sea); background: var(--sea-soft); }
+.accessibility-actions .a11y-action:disabled { opacity: .5; cursor: default; }
+.accessibility-status { margin: 12px 0 0; color: var(--muted); font-size: .9rem; }
+.about-dialog { width: min(720px, calc(100% - 32px)); max-width: 720px; max-height: calc(100vh - 32px); margin: auto; padding: 0; overflow: hidden; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow); }
+.about-dialog[open] { display: grid; grid-template-rows: auto minmax(0, 1fr); }
+.about-dialog::backdrop { background: var(--scrim); }
+.about-dialog-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 22px; border-bottom: 1px solid var(--line); background: var(--bg); }
+.about-dialog-header h2 { font-size: 1.4rem; }
+.about-dialog-body { min-height: 0; overflow: auto; padding: 20px 24px 24px; }
+.about-dialog-body section + section { margin-top: 20px; }
+.about-dialog-body h3 { font-size: 1.1rem; margin-bottom: 8px; }
+.about-dialog-body p { margin: 0; max-width: 70ch; }
+.dialog-cta { display: inline-flex; margin-top: 28px; padding: 9px 15px; border-radius: 8px; background: var(--gold); color: var(--gold-ink); font-weight: 700; text-decoration: none; }
+.dialog-cta:hover { text-decoration: underline; }
+.g-head { padding-block: 22px 16px; }
+.g-head h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); }
+.g-head .en { color: var(--muted); font-size: 1.05rem; margin: 4px 0 0; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+.chip { font-size: .82rem; background: var(--sea-soft); color: var(--ink); padding: 3px 11px; border-radius: 999px; }
+.chip.gold { background: var(--gold-soft); }
+
+.g-body { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 28px; align-items: start; }
+.gallery .main { background: var(--placeholder); border-radius: var(--radius); overflow: hidden; }
+.gallery .main img { display: block; width: 100%; height: auto; }
+.thumbs { display: flex; gap: 8px; margin-top: 8px; flex-wrap: wrap; }
+.thumbs button { padding: 0; border: 2px solid transparent; border-radius: 6px; overflow: hidden; cursor: pointer; background: none; width: 96px; aspect-ratio: 16/10; }
+.thumbs button[aria-current="true"] { border-color: var(--gold); }
+.thumbs img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.caption { color: var(--muted); font-size: .82rem; margin-top: 6px; }
+.desc { margin-top: 22px; }
+.desc p { margin: 0 0 .8em; max-width: 68ch; }
+.install-text { white-space: pre-wrap; overflow-wrap: anywhere; font-size: .95rem; }
+.section-t { font-family: var(--font-display); font-size: 1.15rem; margin: 26px 0 10px; }
+.credits { white-space: pre-line; color: var(--muted); font-size: .95rem; }
+details.post { margin-top: 26px; background: var(--surface); border-radius: var(--radius); border: 1px solid var(--line); }
+details.post summary { cursor: pointer; padding: 14px 16px; font-weight: 700; }
+details.post .post-text { padding: 0 16px 16px; white-space: pre-wrap; overflow-wrap: anywhere; font-size: .95rem; color: var(--ink); max-width: 72ch; }
+.post-text a { overflow-wrap: anywhere; }
+
+.side { display: grid; gap: 14px; position: sticky; top: 70px; }
+.box { background: var(--surface); border-radius: var(--radius); padding: 16px; box-shadow: var(--shadow); display: grid; gap: 10px; min-width: 0; }
+.box h3 { font-size: 1.05rem; }
+.box p { margin: 0; font-size: .92rem; color: var(--muted); }
+.dl { display: flex; align-items: center; gap: 10px; text-decoration: none; background: var(--gold); color: var(--gold-ink); border-radius: 8px; padding: 10px 14px; font-weight: 800; min-width: 0; }
+.dl:hover { filter: brightness(1.05); }
+.dl.alt { background: var(--surface-2); color: var(--ink); border: 1px solid var(--line); font-weight: 700; }
+.dl.alt:hover { border-color: var(--sea); filter: none; }
+.dl svg { flex: none; width: 20px; height: 20px; }
+.dl span { display: grid; min-width: 0; line-height: 1.3; }
+.dl small { font-weight: 600; opacity: .8; font-size: .8rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.stores { display: flex; flex-wrap: wrap; gap: 8px; }
+.store { text-decoration: none; color: var(--ink); border: 1px solid var(--line); background: var(--surface-2); border-radius: 8px; padding: 7px 12px; font-weight: 700; font-size: .92rem; }
+.store:hover { border-color: var(--sea); color: var(--sea); }
+.store small { font-weight: 400; color: var(--muted); }
+.note { background: var(--sea-soft); border-radius: 8px; padding: 10px 12px; font-size: .9rem; color: var(--ink); }
+.linkrow { display: grid; gap: 4px; font-size: .92rem; }
+.facts { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px 14px; margin: 0; font-size: .92rem; }
+.facts dt { color: var(--muted); }
+.facts dd { margin: 0; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+
+footer { border-top: 1px solid var(--line); padding-block: 26px 40px; color: var(--muted); font-size: .92rem; }
+footer p { margin: 0 0 6px; max-width: 80ch; }
+.social-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.masthead .social-links { justify-content: center; }
+.social-link { display: grid; width: 38px; height: 38px; place-items: center; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 50%; text-decoration: none; }
+.social-link:hover { color: var(--sea); background: var(--sea-soft); border-color: var(--sea); }
+.social-link svg { display: block; width: 19px; height: 19px; }
+
+@media (max-width: 860px) {
+  .masthead { padding-block: 28px 14px; }
+  .g-body { grid-template-columns: minmax(0, 1fr); }
+  .side { position: static; }
+  .sheet { inset: 0; border-radius: 0; }
+}
+@media (max-width: 420px) {
+  .thumbs button { width: 72px; }
+}
+@media (prefers-reduced-motion: reduce) { .card { transition: none; } .card:hover { transform: none; } }
+</style>
+
+<div class="app" lang="he">
+  <header class="wrap masthead">
+    <div>
+      <div class="masthead-brand">
+        <img class="masthead-logo" src="img/hebrewadventurelogo.webp" alt="הרפתקה עברית">
+        <h1>הרפתקה <span>עברית</span></h1>
+      </div>
+      <p class="lede">קהילה ומיזם להנגשת משחקי מחשב בעברית, עם דגש על משחקי הרפתקאות.</p>
+      <nav class="social-links" aria-label="הרשתות החברתיות שלנו">
+        <a class="social-link" href="https://www.facebook.com/groups/hebrewadventure" target="_blank" rel="noopener" aria-label="Facebook group" title="Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.6-1.5h1.7V4.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V11H7.3v3h2.8v8h3.4Z"/></svg>
+        </a>
+        <a class="social-link" href="https://discord.gg/rPGDan8TGu" target="_blank" rel="noopener" aria-label="Discord" title="Discord">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.7 6.1a16 16 0 0 0-4.1-1.3l-.5 1a14 14 0 0 0-4.2 0l-.5-1a16 16 0 0 0-4.1 1.3C3.7 10 3 13.8 3.4 17.5a16.6 16.6 0 0 0 5 2.5l1.1-1.8-1.7-.8.4-.3a11.8 11.8 0 0 0 7.4 0l.4.3-1.7.8 1.1 1.8a16.6 16.6 0 0 0 5-2.5c.5-4.3-.8-8-3.3-11.4ZM9 14.5c-.9 0-1.6-.8-1.6-1.8s.7-1.8 1.6-1.8 1.6.8 1.6 1.8-.7 1.8-1.6 1.8Zm6 0c-.9 0-1.6-.8-1.6-1.8s.7-1.8 1.6-1.8 1.6.8 1.6 1.8-.7 1.8-1.6 1.8Z"/></svg>
+        </a>
+        <a class="social-link" href="https://www.youtube.com/@hebrewadventure3316" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.7 15.4V8.6l5.9 3.4-5.9 3.4Z"/></svg>
+        </a>
+        <a class="social-link" href="https://twitter.com/HebrewAdventure" target="_blank" rel="noopener" aria-label="X (Twitter)" title="X (Twitter)">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.6 5.5 22H2.4l7.3-8.4L1.8 2h6.5l4.5 6.7L18.9 2Zm-1.1 18h1.7L7.2 3.9H5.4L17.8 20Z"/></svg>
+        </a>
+        <a class="social-link" href="https://www.instagram.com/hebrewadventuregames/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a class="social-link" href="https://bsky.app/profile/hebrewadventure.bsky.social" target="_blank" rel="noopener" aria-label="Bluesky" title="Bluesky">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 11c-1.5-2.2-5.3-6.2-8.3-6.2-1.3 0-1.5 1.2-1 2.7 1.2 3.5 5.8 5.4 7.9 5.4-2.7 0-4.8 1.2-4.5 3.2.3 1.9 2.6 3.5 5.9 1.8V11Zm0 0c1.5-2.2 5.3-6.2 8.3-6.2 1.3 0 1.5 1.2 1 2.7-1.2 3.5-5.8 5.4-7.9 5.4 2.7 0 4.8 1.2 4.5 3.2-.3 1.9-2.6 3.5-5.9 1.8V11Z"/></svg>
+        </a>
+        <a class="social-link" href="https://github.com/adventurebrew" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.53-1.34-1.31-1.7-1.31-1.7-1.07-.73.08-.72.08-.72 1.18.08 1.8 1.21 1.8 1.21 1.05 1.8 2.75 1.28 3.42.98.11-.76.41-1.28.75-1.58-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.2-3.1-.12-.29-.52-1.47.11-3.07 0 0 .98-.31 3.2 1.18.93-.26 1.92-.39 2.91-.39.99 0 1.98.13 2.91.39 2.22-1.49 3.2-1.18 3.2-1.18.63 1.6.23 2.78.11 3.07.75.81 1.2 1.84 1.2 3.1 0 4.42-2.7 5.4-5.27 5.69.42.36.8 1.06.8 2.14 0 1.54-.01 2.78-.01 3.16 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+        </a>
+      </nav>
+      <div class="tally" id="tally"></div>
+    </div>
+  </header>
+
+  <div class="toolbar">
+    <div class="wrap tools">
+      <label class="search">
+        <input id="q" type="search" aria-label="חיפוש משחק" placeholder="חיפוש לפי שם בעברית או באנגלית, חברה או מתרגם" autocomplete="off">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
+      </label>
+      <select id="category" aria-label="קטגוריות"><option value="all">כל הקטגוריות</option></select>
+      <select id="genre" aria-label="ז'אנרים"><option value="">כל הז'אנרים</option></select>
+      <select id="sort" aria-label="מיון">
+        <option value="new">תרגומים חדשים קודם</option>
+        <option value="abc">לפי שם (א–ת)</option>
+        <option value="year">לפי שנת יציאה</option>
+      </select>
+      <button id="reset" class="btn-reset" type="button">איפוס</button>
+      <span class="count" id="count"></span>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <div class="grid" id="grid"></div>
+  </main>
+
+  <footer class="wrap">
+    <p>הנתונים נאספו מ<a href="https://www.facebook.com/groups/hebrewadventure/permalink/547042725899828" target="_blank" rel="noopener">קטלוג המשחקים בקבוצת הרפתקה עברית</a> ומ<a href="https://docs.google.com/spreadsheets/d/1ZCnoP14ewZ89ab_AdaUqHiWoGMyge4v8GjoZvjjZje4/edit" target="_blank" rel="noopener">גיליון הקטלוג המורחב</a>. צילומי המסך לקוחים מפוסטי ההשקה בקבוצה.</p>
+    <p>הטלאים מתרגמים משחקים קיימים. כדי לשחק צריך עותק חוקי של המשחק, ולכן הקישורים בעמוד מובילים לחנויות הרשמיות.</p>
+    <p>כל הזכויות במשחקים, בשמות, בדמויות ובסימנים המסחריים שמורות ליוצרים ולבעלי הזכויות שלהם. הקטלוג אינו קשור לבעלי הזכויות ואינו מייצג אותם.</p>
+    <p>רוצים לעזור בתרגום הבא? <a href="https://www.facebook.com/groups/hebrewadventure" target="_blank" rel="noopener">הצטרפו לקבוצה</a>. לשאלות על תרגומים או לשיחה על משחקים בעברית, הצטרפו לדיסקורד שלנו ועקבו אחרינו ברשתות:</p>
+    <nav class="social-links" aria-label="הרשתות החברתיות שלנו">
+      <a class="social-link" href="https://www.facebook.com/groups/hebrewadventure" target="_blank" rel="noopener" aria-label="Facebook group" title="Facebook">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.6-1.5h1.7V4.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V11H7.3v3h2.8v8h3.4Z"/></svg>
+      </a>
+      <a class="social-link" href="https://discord.gg/rPGDan8TGu" target="_blank" rel="noopener" aria-label="Discord" title="Discord">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.7 6.1a16 16 0 0 0-4.1-1.3l-.5 1a14 14 0 0 0-4.2 0l-.5-1a16 16 0 0 0-4.1 1.3C3.7 10 3 13.8 3.4 17.5a16.6 16.6 0 0 0 5 2.5l1.1-1.8-1.7-.8.4-.3a11.8 11.8 0 0 0 7.4 0l.4.3-1.7.8 1.1 1.8a16.6 16.6 0 0 0 5-2.5c.5-4.3-.8-8-3.3-11.4ZM9 14.5c-.9 0-1.6-.8-1.6-1.8s.7-1.8 1.6-1.8 1.6.8 1.6 1.8-.7 1.8-1.6 1.8Zm6 0c-.9 0-1.6-.8-1.6-1.8s.7-1.8 1.6-1.8 1.6.8 1.6 1.8-.7 1.8-1.6 1.8Z"/></svg>
+      </a>
+      <a class="social-link" href="https://www.youtube.com/@hebrewadventure3316" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.7 15.4V8.6l5.9 3.4-5.9 3.4Z"/></svg>
+      </a>
+      <a class="social-link" href="https://twitter.com/HebrewAdventure" target="_blank" rel="noopener" aria-label="X (Twitter)" title="X (Twitter)">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.6 5.5 22H2.4l7.3-8.4L1.8 2h6.5l4.5 6.7L18.9 2Zm-1.1 18h1.7L7.2 3.9H5.4L17.8 20Z"/></svg>
+      </a>
+      <a class="social-link" href="https://www.instagram.com/hebrewadventuregames/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r="1" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <a class="social-link" href="https://bsky.app/profile/hebrewadventure.bsky.social" target="_blank" rel="noopener" aria-label="Bluesky" title="Bluesky">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 11c-1.5-2.2-5.3-6.2-8.3-6.2-1.3 0-1.5 1.2-1 2.7 1.2 3.5 5.8 5.4 7.9 5.4-2.7 0-4.8 1.2-4.5 3.2.3 1.9 2.6 3.5 5.9 1.8V11Zm0 0c1.5-2.2 5.3-6.2 8.3-6.2 1.3 0 1.5 1.2 1 2.7-1.2 3.5-5.8 5.4-7.9 5.4 2.7 0 4.8 1.2 4.5 3.2-.3 1.9-2.6 3.5-5.9 1.8V11Z"/></svg>
+      </a>
+      <a class="social-link" href="https://github.com/adventurebrew" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.53-1.34-1.31-1.7-1.31-1.7-1.07-.73.08-.72.08-.72 1.18.08 1.8 1.21 1.8 1.21 1.05 1.8 2.75 1.28 3.42.98.11-.76.41-1.28.75-1.58-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.2-3.1-.12-.29-.52-1.47.11-3.07 0 0 .98-.31 3.2 1.18.93-.26 1.92-.39 2.91-.39.99 0 1.98.13 2.91.39 2.22-1.49 3.2-1.18 3.2-1.18.63 1.6.23 2.78.11 3.07.75.81 1.2 1.84 1.2 3.1 0 4.42-2.7 5.4-5.27 5.69.42.36.8 1.06.8 2.14 0 1.54-.01 2.78-.01 3.16 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+      </a>
+    </nav>
+
+  </footer>
+</div>
+
+<dialog id="about-dialog" class="about-dialog" aria-labelledby="about-title">
+  <header class="about-dialog-header">
+    <h2 id="about-title">על המיזם</h2>
+    <button id="about-close" class="btn-ghost" type="button" aria-label="סגירת חלון על המיזם">סגירה</button>
+  </header>
+  <div class="about-dialog-body">
+    <section>
+      <h3>מטרת המיזם</h3>
+      <p>מטרת המיזם היא הנגשת משחקים בעברית לטובת מעריצים מבוגרים ושחקנים צעירים. במסגרת המיזם שוחררו תרגומים ל־180 משחקים, ביניהם תוכלו למצוא את אי הקופים, מסע בחלל, פורטל והנסיך הפרסי. המבוגרים שמביניכם יכולים כעת ליהנות ממשחקים אהובים ומוצלחים, שהשתדרגו בתכנים עבריים כגון כתוביות, ממשק, גרפיקה ואפילו דיבוב, ובאפשרותכם גם לקחת חלק פעיל בתהליך היצירה. הצעירים יכולים ליהנות מהמשחקים גם ללא ידע באנגלית, ובמשחקים המדובבים לאנגלית אולי אפילו ללמוד מילה באנגלית או כמה.</p>
+    </section>
+  </div>
+</dialog>
+<dialog id="volunteering-dialog" class="about-dialog" aria-labelledby="volunteering-title">
+  <header class="about-dialog-header">
+    <h2 id="volunteering-title">הזדמנויות התנדבות</h2>
+    <button id="volunteering-close" class="btn-ghost" type="button" aria-label="סגירת חלון הזדמנויות התנדבות">סגירה</button>
+  </header>
+  <div class="about-dialog-body">
+    <section>
+      <h3>איך אפשר לעזור?</h3>
+      <p>מיזם הרפתקה עברית מתפתח בזכות אנשים שתורמים מהידע ומהזמן שלהם. אפשר לקחת חלק בתרגום משחקים, בעריכה לשונית, בבדיקות, בסיוע טכני ועוד - בהתאם לידע ולתחומי העניין שלכם.</p>
+      <p>רוצים להצטרף אבל לא בטוחים מאיפה להתחיל? ברשימת המשחקים תוכלו למצוא פרטים על משחקים והזדמנויות להתנדב במיזם.</p>
+      <a class="dialog-cta" href="https://bit.ly/hebrewadventurecatalog" target="_blank" rel="noopener">לרשימת המשחקים והזדמנויות ההתנדבות</a>
+    </section>
+  </div>
+</dialog>
+<button id="accessibility-toggle" class="btn-ghost accessibility-toggle" type="button" aria-controls="accessibility-panel" aria-expanded="false">נגישות</button>
+<section id="accessibility-panel" class="accessibility-panel" aria-labelledby="accessibility-title" hidden>
+  <header>
+    <h2 id="accessibility-title">הגדרות נגישות</h2>
+    <button id="accessibility-close" class="btn-ghost" type="button" aria-label="סגירת תפריט נגישות">סגירה</button>
+  </header>
+  <div class="accessibility-actions">
+    <button id="a11y-smaller" class="a11y-action" type="button">הקטנת טקסט</button>
+    <button id="a11y-larger" class="a11y-action" type="button">הגדלת טקסט</button>
+    <button id="a11y-contrast" class="a11y-action" type="button" aria-pressed="false">ניגודיות גבוהה</button>
+    <button id="a11y-links" class="a11y-action" type="button" aria-pressed="false">הדגשת קישורים</button>
+    <button id="a11y-motion" class="a11y-action" type="button" aria-pressed="false">הפחתת תנועה</button>
+    <button id="a11y-reset" class="a11y-action" type="button">איפוס נגישות</button>
+  </div>
+  <p id="a11y-status" class="accessibility-status" role="status" aria-live="polite">גודל הטקסט: 100%</p>
+</section>
+<button id="back-to-top" class="btn-ghost back-to-top" type="button" aria-label="חזרה לראש העמוד" hidden>↑ חזרה למעלה</button>
+<div class="scrim" id="scrim" hidden></div>
+<article class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="g-title" hidden tabindex="-1"></article>
+
+<script src="games.js"></script>
+<script>
+(function () {
+  document.documentElement.setAttribute("dir", "rtl");
+  document.documentElement.setAttribute("lang", "he");
+
+  var G = (window.GAMES || []).slice();
+  var byId = {};
+  G.forEach(function (g) { byId[g.id] = g; });
+
+  var genresOf = function (g) { return Array.isArray(g.genres) ? g.genres : (g.genre ? [g.genre] : []); };
+  var hasHebrewDubbing = function (g) { return g.scope.some(function (item) { return /^דיבוב/.test(item); }); };
+  var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); };
+  var norm = function (s) {
+    return String(s || "").toLowerCase().replace(/[֑-ׇ]/g, "").replace(/[׳`’]/g, "'").replace(/[״“”]/g, '"')
+      .replace(/["'\-–־:,.!?()]/g, " ").replace(/\s+/g, " ").trim();
+  };
+  G.forEach(function (g) { g._q = norm([g.he, g.en, g.company, genresOf(g).join(" "), g.credits].join(" ")); });
+
+  var CATEGORIES = [
+    { id: "all", label: "כל הקטגוריות", test: function () { return true; } },
+    { id: "lucas", label: "לוקאסארטס", test: function (g) { return /לוקאס/.test(g.company); } },
+    { id: "sierra", label: "סיירה", test: function (g) { return /סיירה/.test(g.company); } },
+    { id: "builtin", label: "עברית מובנית", test: function (g) { return g.builtin; } },
+    { id: "scummvm", label: "ScummVM", test: function (g) { return /scummvm/i.test(g.runtime); } },
+    { id: "source", label: "Source", test: function (g) { return g.engine === "Source"; } },
+    { id: "dub", label: "מדובבים", test: hasHebrewDubbing },
+    { id: "heroine", label: "גיבורה ראשית", test: function (g) { return /^(כן|גם)/.test(g.female); } },
+    { id: "kids", label: "לילדים", test: function (g) { return g.age && g.age <= 10; } }
+  ];
+
+  var state = { category: "all", q: "", genre: "", sort: "new" };
+  var current = [];
+
+  // ---------- header ----------
+  var dubbedCount = G.filter(hasHebrewDubbing).length;
+  var latest = G.filter(function (g) { return g.tdate; }).sort(function (a, b) { return a.tdate < b.tdate ? 1 : -1; })[0];
+  document.getElementById("tally").innerHTML =
+    "<span><b>" + G.length + "</b> משחקים מתורגמים</span>" +
+    "<span><b>" + dubbedCount + "</b> משחקים עם דיבוב בעברית</span>" +
+    '<span><a href="https://www.facebook.com/groups/hebrewadventure" target="_blank" rel="noopener"><b>6,000+</b> חברי הקבוצה</a></span>' +
+    (latest ? "<span>תרגום אחרון: <a href=\"#" + latest.id + "\">" + esc(latest.he) + "</a></span>" : "") +
+    '<span><a href="#about-dialog" id="about-open" aria-haspopup="dialog" aria-controls="about-dialog">על המיזם</a></span>' +
+    '<span><a href="#volunteering-dialog" id="volunteering-open" aria-haspopup="dialog" aria-controls="volunteering-dialog">הזדמנויות התנדבות</a></span>';
+
+  var cs = document.getElementById("category");
+  CATEGORIES.forEach(function (v) {
+    var n = G.filter(v.test).length;
+    var option = cs.options[0];
+    if (v.id === "all") {
+      option.textContent = v.label;
+      return;
+    }
+    option = document.createElement("option");
+    option.value = v.id;
+    option.textContent = v.label + " (" + n + ")";
+    cs.appendChild(option);
+  });
+  cs.addEventListener("change", function () { state.category = cs.value; render(); });
+
+  var genres = {};
+  G.forEach(function (g) {
+    genresOf(g).forEach(function (genre) { genres[genre] = (genres[genre] || 0) + 1; });
+  });
+  var gs = document.getElementById("genre");
+  Object.keys(genres).sort(function (a, b) { return genres[b] - genres[a]; }).forEach(function (k) {
+    var o = document.createElement("option"); o.value = k; o.textContent = k + " (" + genres[k] + ")"; gs.appendChild(o);
+  });
+  gs.addEventListener("change", function () { state.genre = gs.value; render(); });
+  var ss = document.getElementById("sort");
+  ss.addEventListener("change", function () { state.sort = ss.value; render(); });
+  var qi = document.getElementById("q");
+  qi.addEventListener("input", function () { state.q = qi.value; render(); });
+  document.getElementById("reset").addEventListener("click", function () {
+    state.category = "all";
+    state.genre = "";
+    state.q = "";
+    state.sort = "new";
+    cs.value = state.category;
+    gs.value = state.genre;
+    ss.value = state.sort;
+    qi.value = state.q;
+    render();
+  });
+  var aboutDialog = document.getElementById("about-dialog");
+  document.getElementById("about-open").addEventListener("click", function (event) {
+    event.preventDefault();
+    aboutDialog.showModal();
+  });
+  document.getElementById("about-close").addEventListener("click", function () { aboutDialog.close(); });
+  aboutDialog.addEventListener("click", function (event) {
+    var rect = aboutDialog.getBoundingClientRect();
+    if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) {
+      aboutDialog.close();
+    }
+  });
+  var volunteeringDialog = document.getElementById("volunteering-dialog");
+  document.getElementById("volunteering-open").addEventListener("click", function (event) {
+    event.preventDefault();
+    volunteeringDialog.showModal();
+  });
+  document.getElementById("volunteering-close").addEventListener("click", function () { volunteeringDialog.close(); });
+  volunteeringDialog.addEventListener("click", function (event) {
+    var rect = volunteeringDialog.getBoundingClientRect();
+    if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) {
+      volunteeringDialog.close();
+    }
+  });
+  var backToTop = document.getElementById("back-to-top");
+  var accessibilityToggle = document.getElementById("accessibility-toggle");
+  var accessibilityPanel = document.getElementById("accessibility-panel");
+  var accessibilityClose = document.getElementById("accessibility-close");
+  var a11yStatus = document.getElementById("a11y-status");
+  var updateBackToTop = function () { backToTop.hidden = window.scrollY < 320 || !accessibilityPanel.hidden; };
+  window.addEventListener("scroll", updateBackToTop, { passive: true });
+  updateBackToTop();
+  backToTop.addEventListener("click", function () {
+    window.scrollTo({
+      top: 0,
+      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches || document.documentElement.classList.contains("a11y-reduce-motion") ? "auto" : "smooth"
+    });
+  });
+  function closeAccessibilityPanel(returnFocus) {
+    accessibilityPanel.hidden = true;
+    accessibilityToggle.setAttribute("aria-expanded", "false");
+    updateBackToTop();
+    if (returnFocus) accessibilityToggle.focus();
+  }
+  accessibilityToggle.addEventListener("click", function () {
+    if (accessibilityPanel.hidden) {
+      accessibilityPanel.hidden = false;
+      accessibilityToggle.setAttribute("aria-expanded", "true");
+      updateBackToTop();
+      accessibilityClose.focus();
+    } else {
+      closeAccessibilityPanel(true);
+    }
+  });
+  accessibilityClose.addEventListener("click", function () { closeAccessibilityPanel(true); });
+  document.addEventListener("click", function (event) {
+    if (!accessibilityPanel.hidden && !accessibilityPanel.contains(event.target) && !accessibilityToggle.contains(event.target)) {
+      closeAccessibilityPanel(false);
+    }
+  });
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape" && !accessibilityPanel.hidden) {
+      event.preventDefault();
+      closeAccessibilityPanel(true);
+    }
+  });
+
+  var textSize = 100;
+  var smallerText = document.getElementById("a11y-smaller");
+  var largerText = document.getElementById("a11y-larger");
+  var updateTextSize = function () {
+    document.documentElement.style.setProperty("--a11y-font-size", textSize + "%");
+    smallerText.disabled = textSize <= 100;
+    largerText.disabled = textSize >= 150;
+    a11yStatus.textContent = "גודל הטקסט: " + textSize + "%";
+  };
+  smallerText.addEventListener("click", function () { textSize = Math.max(100, textSize - 10); updateTextSize(); });
+  largerText.addEventListener("click", function () { textSize = Math.min(150, textSize + 10); updateTextSize(); });
+  updateTextSize();
+
+  function toggleAccessibilityClass(buttonId, className, label) {
+    var button = document.getElementById(buttonId);
+    button.addEventListener("click", function () {
+      var enabled = document.documentElement.classList.toggle(className);
+      button.setAttribute("aria-pressed", String(enabled));
+      a11yStatus.textContent = label + (enabled ? " הופעלה" : " בוטלה");
+    });
+  }
+  toggleAccessibilityClass("a11y-contrast", "a11y-high-contrast", "ניגודיות גבוהה");
+  toggleAccessibilityClass("a11y-links", "a11y-underline-links", "הדגשת קישורים");
+  toggleAccessibilityClass("a11y-motion", "a11y-reduce-motion", "הפחתת תנועה");
+  document.getElementById("a11y-reset").addEventListener("click", function () {
+    document.documentElement.classList.remove("a11y-high-contrast", "a11y-underline-links", "a11y-reduce-motion");
+    textSize = 100;
+    updateTextSize();
+    ["a11y-contrast", "a11y-links", "a11y-motion"].forEach(function (id) {
+      document.getElementById(id).setAttribute("aria-pressed", "false");
+    });
+    a11yStatus.textContent = "הגדרות הנגישות אופסו.";
+  });
+
+  // ---------- grid ----------
+  function fmtDate(iso) {
+    if (!iso) return "";
+    var p = iso.split("-"); return Number(p[2]) + "." + Number(p[1]) + "." + p[0];
+  }
+  function cover(g, eager) {
+    if (g.imgs.length) {
+      var i = g.imgs[0];
+      return '<img src="' + esc(i.src) + '" width="' + i.w + '" height="' + i.h + '" alt="צילום מסך מהגרסה העברית של ' + esc(g.he) + '"' + (eager ? "" : ' loading="lazy"') + ' decoding="async">';
+    }
+    return '<div class="ph">' + esc(g.he) + "</div>";
+  }
+  function card(g, idx) {
+    var flags = [];
+    if (g.builtin) flags.push('<span class="flag">מובנה</span>');
+    var dubbing = g.scope.filter(function (item) { return /^דיבוב/.test(item); })[0];
+    if (dubbing) flags.push('<span class="flag">' + (dubbing === "דיבוב" ? "מדובב" : "דיבוב חלקי") + '</span>');
+    var otherGenres = genresOf(g).filter(function (genre) { return genre !== "הרפתקאות"; }).join(", ");
+    var meta = [g.year, g.company, otherGenres].filter(Boolean).join(" · ");
+    return '<a class="card" href="#' + g.id + '">' +
+      '<div class="shot">' + cover(g, idx < 8) + (flags.length ? '<div class="flags">' + flags.join("") + "</div>" : "") + "</div>" +
+      '<div class="cbody"><h3>' + esc(g.he) + "</h3>" +
+      (g.en ? '<p class="en ltr" dir="ltr">' + esc(g.en) + "</p>" : "") +
+      '<p class="meta">' + esc(meta) + "</p></div></a>";
+  }
+  function render() {
+    var category = CATEGORIES.filter(function (x) { return x.id === state.category; })[0];
+    var q = norm(state.q);
+    var terms = q ? q.split(" ") : [];
+    current = G.filter(function (g) {
+      if (!category.test(g)) return false;
+      if (state.genre && genresOf(g).indexOf(state.genre) < 0) return false;
+      for (var i = 0; i < terms.length; i++) if (g._q.indexOf(terms[i]) < 0) return false;
+      return true;
+    });
+    current.sort(function (a, b) {
+      if (state.sort === "abc") return a.he.localeCompare(b.he, "he");
+      if (state.sort === "year") return (a.year || 9999) - (b.year || 9999) || a.he.localeCompare(b.he, "he");
+      return (b.tdate || "").localeCompare(a.tdate || "");
+    });
+    var grid = document.getElementById("grid");
+    grid.innerHTML = current.length ? current.map(card).join("") :
+      '<div class="empty"><h3>לא נמצא משחק מתאים</h3><p>נסו לשנות את הסינון או לחצו על "איפוס".</p></div>';
+    document.getElementById("count").textContent = current.length + " מתוך " + G.length;
+  }
+
+  // ---------- game sheet ----------
+  var sheet = document.getElementById("sheet");
+  var scrim = document.getElementById("scrim");
+  var lastFocus = null, savedScroll = 0;
+
+  var ICON_DL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>';
+  var ICON_POST = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 5h16v11H8l-4 4z"/></svg>';
+
+  function linkify(text) {
+    return esc(text).replace(/https?:\/\/[^\s<>"]+/g, function (u) {
+      var clean = u.replace(/[).,;!?]+$/, ""); var tail = u.slice(clean.length);
+      return '<a href="' + clean + '" target="_blank" rel="noopener" dir="ltr">' + clean + "</a>" + tail;
+    });
+  }
+  function paras(text) {
+    return String(text || "").split(/\n+/).filter(function (s) { return s.trim(); }).map(function (s) { return "<p>" + esc(s) + "</p>"; }).join("");
+  }
+  function ext(href, inner, cls) { return '<a class="' + cls + '" href="' + esc(href) + '" target="_blank" rel="noopener">' + inner + "</a>"; }
+
+  function patchBox(g) {
+    var h = '<section class="box" aria-labelledby="pb-' + g.id + '"><h3 id="pb-' + g.id + '">טלאי התרגום</h3>';
+    if (g.builtin) {
+      h += '<div class="note">העברית מובנית במשחק עצמו. אין צורך בטלאי: בוחרים עברית בהגדרות השפה של המשחק.</div>';
+    }
+    if (g.patch.length) {
+      var mainHost = /Google Drive|Dropbox|GitHub|OneDrive|MEGA|MediaFire|itch\.io|Steam Workshop/;
+      var ps = g.patch.slice().sort(function (a, b) {
+        var aIsPost = a.url === g.post ? 1 : 0, bIsPost = b.url === g.post ? 1 : 0;
+        return (bIsPost - aIsPost) || ((mainHost.test(b.name) ? 1 : 0) - (mainHost.test(a.name) ? 1 : 0));
+      });
+      ps.forEach(function (p, i) {
+        var isPost = p.url === g.post, icon = isPost ? ICON_POST : ICON_DL;
+        if (ps.length === 1) {
+          h += ext(p.url, icon + "<span>" + (isPost ? esc(p.label || "לפרטים בפוסט המקורי") : "הורדת טלאי התרגום") + "<small>" + esc(isPost ? p.name : (p.label ? p.label + " · " + p.name : p.name)) + "</small></span>", "dl");
+        } else if (p.label) {
+          h += ext(p.url, icon + "<span>" + esc(p.label) + "<small>" + esc(p.name) + "</small></span>", "dl");
+        } else if (i === 0) {
+          h += ext(p.url, icon + "<span>" + (isPost ? "לפרטים בפוסט המקורי" : "הורדת טלאי התרגום") + "<small>" + esc(p.name) + "</small></span>", "dl");
+        } else {
+          h += ext(p.url, ICON_DL + "<span>קישור נוסף מהפוסט<small>" + esc(p.name) + "</small></span>", "dl alt");
+        }
+      });
+    } else if (!g.builtin && g.post) {
+      h += ext(g.post, ICON_DL + "<span>להורדה מהפוסט בקבוצה<small>" + (g.inComment ? "הקישור נמצא בתגובה הראשונה לפוסט" : (g.install ? "הקישור בפוסט המקורי" : "הקישור והוראות ההתקנה בפוסט")) + "</small></span>", "dl");
+    }
+    if (g.post) h += '<p><a href="' + esc(g.post) + '" target="_blank" rel="noopener">לפוסט ההשקה בקבוצה</a>' + (g.inComment && g.patch.length ? " (עדכונים בתגובות)" : "") + "</p>";
+    return h + "</section>";
+  }
+  function buyBox(g) {
+    var h = '<section class="box"><h3>השגת המשחק</h3>';
+    if (g.buy.length) {
+      h += '<div class="stores">' + g.buy.map(function (b) {
+        return ext(b.url, esc(b.name) + (b.community ? " <small>(נבדק ע״י הקהילה)</small>" : ""), "store");
+      }).join("") + "</div>";
+    } else {
+      h += "<p>המשחק לא נמכר כרגע בגרסה שהתרגום תומך בה. פרטים על הגרסה הנדרשת נמצאים בפוסט המקורי.</p>";
+    }
+    if (g.cd) h += "<p>התרגום עובד גם עם התקליטורים המקוריים" + (g.cd === "קהילה" ? " (לפי בדיקות הקהילה)" : "") + ".</p>";
+    if (g.platforms) h += "<p>העברית זמינה גם ב: <span class=\"ltr\">" + esc(g.platforms) + "</span></p>";
+    var tools = g.tools.slice();
+    if (!tools.length && /scummvm/i.test(g.runtime)) tools.push({ name: "ScummVM", url: "https://www.scummvm.org/downloads/" });
+    if (!tools.length && /dosbox/i.test(g.runtime)) tools.push({ name: "DOSBox", url: "https://www.dosbox.com/download.php?main=1" });
+    if (tools.length) h += "<p>נדרש להרצה: " + tools.map(function (t) { return '<a href="' + esc(t.url) + '" target="_blank" rel="noopener">' + esc(t.name) + "</a>"; }).join(" · ") + "</p>";
+    return h + "</section>";
+  }
+  function factsBox(g) {
+    var rows = [];
+    if (g.year) rows.push(["שנת יציאה", g.year]);
+    if (g.company) rows.push(["חברה", g.company]);
+    var gameGenres = genresOf(g);
+    if (gameGenres.length) rows.push(["ז'אנרים", gameGenres.join(", ")]);
+    if (g.age) rows.push(["גיל מומלץ", g.age + "+"]);
+    else if (g.rating) rows.push(["דירוג גילאים", g.rating + "+"]);
+    if (g.scope.length) rows.push(["מה תורגם", g.scope.join(", ")]);
+    if (g.runtime) rows.push(["סביבת הרצה", g.runtime]);
+    if (g.female) rows.push(["גיבורה נשית", g.female]);
+    if (g.tdate) rows.push(["תאריך התרגום", fmtDate(g.tdate)]);
+    if (!rows.length) return "";
+    return '<section class="box"><h3>פרטים</h3><dl class="facts">' + rows.map(function (r) { return "<dt>" + esc(r[0]) + "</dt><dd>" + esc(r[1]) + "</dd>"; }).join("") + "</dl></section>";
+  }
+
+  function openGame(id) {
+    var g = byId[id]; if (!g) return;
+    if (sheet.hidden) { lastFocus = document.activeElement; savedScroll = window.scrollY; }
+    var idx = current.indexOf(g);
+    var list = idx > -1 ? current : G;
+    idx = list.indexOf(g);
+    var prev = list[idx - 1], next = list[idx + 1];
+
+    var chips = [];
+    if (g.builtin) chips.push('<span class="chip gold">עברית מובנית</span>');
+    g.scope.forEach(function (s) { chips.push('<span class="chip">' + esc(s) + "</span>"); });
+    if (g.age) chips.push('<span class="chip">מגיל ' + g.age + "</span>");
+    if (g.runtime) chips.push('<span class="chip ltr">' + esc(g.runtime) + "</span>");
+
+    var gal = "";
+    if (g.imgs.length) {
+      gal = '<div class="gallery"><div class="main"><img id="mainshot" src="' + esc(g.imgs[0].src) + '" width="' + g.imgs[0].w + '" height="' + g.imgs[0].h + '" alt="צילום מסך 1 מתוך ' + g.imgs.length + " מהגרסה העברית של " + esc(g.he) + '"></div>';
+      if (g.imgs.length > 1) {
+        gal += '<div class="thumbs" role="group" aria-label="צילומי מסך">' + g.imgs.map(function (im, i) {
+          return '<button type="button" data-i="' + i + '" aria-current="' + (i === 0) + '" aria-label="צילום מסך ' + (i + 1) + '"><img src="' + esc(im.src) + '" alt="" loading="lazy"></button>';
+        }).join("") + "</div>";
+      }
+      gal += '<div class="caption">' + (g.install ? "תמונות מתוך תיקיית המשחק." : "צילומי מסך מהגרסה העברית, מתוך פוסט ההשקה בקבוצה.") + "</div></div>";
+    } else {
+      gal = '<div class="gallery"><div class="main" style="aspect-ratio:16/10;position:relative"><div class="ph">' + esc(g.he) + '</div></div><div class="caption">אין צילומי מסך בפוסט ההשקה של המשחק הזה.</div></div>';
+    }
+
+    var more = "";
+    var extraLinks = [];
+    if (g.video) extraLinks.push('<a href="' + esc(g.video) + '" target="_blank" rel="noopener">צפייה בסרטון מהגרסה העברית</a>');
+    g.more.forEach(function (m) { extraLinks.push('<a href="' + esc(m.url) + '" target="_blank" rel="noopener" class="ltr">' + esc(m.name) + "</a>"); });
+    if (extraLinks.length) more = '<section class="box"><h3>קישורים נוספים</h3><div class="linkrow">' + extraLinks.join("") + "</div></section>";
+
+    sheet.innerHTML =
+      '<div class="sheet-in">' +
+      '<div class="sheet-bar"><span class="crumb">קטלוג הרפתקה עברית › ' + esc(g.he) + "</span>" +
+      '<button class="btn-ghost" type="button" data-go="' + (prev ? prev.id : "") + '"' + (prev ? "" : " disabled") + ">→ הקודם</button>" +
+      '<button class="btn-ghost" type="button" data-go="' + (next ? next.id : "") + '"' + (next ? "" : " disabled") + ">הבא ←</button>" +
+      '<button class="btn-ghost" type="button" data-close>סגירה ✕</button></div>' +
+      '<div class="g-head"><h2 id="g-title">' + esc(g.he) + "</h2>" + (g.en ? '<p class="en ltr" dir="ltr">' + esc(g.en) + "</p>" : "") +
+      '<div class="chips">' + chips.join("") + "</div></div>" +
+      '<div class="g-body"><div>' + gal +
+      '<div class="desc"><h3 class="section-t">על המשחק</h3>' + paras(g.desc) + "</div>" +
+      (g.install ? '<section><h3 class="section-t">הוראות התקנה</h3><div class="install-text">' + linkify(g.install) + "</div></section>" : "") +
+      (g.notes ? '<h3 class="section-t">הערות</h3><div class="note">' + linkify(g.notes).replace(/\n/g, "<br>") + "</div>" : "") +
+      (g.credits ? '<h3 class="section-t">צוות התרגום</h3><div class="credits">' + esc(g.credits) + "</div>" : "") +
+      (g.full ? '<details class="post"><summary>' + (g.install ? "הפוסט המקורי" : "הפוסט המקורי והוראות ההתקנה") + '</summary><div class="post-text">' + linkify(g.full) + "</div></details>" : "") +
+      "</div>" +
+      '<aside class="side">' + patchBox(g) + buyBox(g) + factsBox(g) + more + "</aside></div></div>";
+
+    sheet.hidden = false; scrim.hidden = false;
+    document.body.style.overflow = "hidden";
+    sheet.scrollTop = 0;
+    sheet.focus({ preventScroll: true });
+    document.title = g.he + " · קטלוג הרפתקה עברית";
+  }
+  function closeSheet() {
+    if (sheet.hidden) return;
+    sheet.hidden = true; scrim.hidden = true; sheet.innerHTML = "";
+    document.body.style.overflow = "";
+    document.title = "קטלוג הרפתקה עברית";
+    window.scrollTo(0, savedScroll);
+    if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+  }
+  function route() {
+    var h = location.hash.slice(1);
+    if (/^g\d{3}$/.test(h) && byId[h]) openGame(h); else closeSheet();
+  }
+  sheet.addEventListener("click", function (e) {
+    var t = e.target.closest("[data-go],[data-close],.thumbs button");
+    if (!t) return;
+    if (t.hasAttribute("data-close")) { location.hash = "catalog"; return; }
+    if (t.dataset.go) { location.hash = t.dataset.go; return; }
+    var g = byId[location.hash.slice(1)]; if (!g) return;
+    var i = Number(t.dataset.i), im = g.imgs[i], main = document.getElementById("mainshot");
+    main.src = im.src; main.width = im.w; main.height = im.h;
+    main.alt = "צילום מסך " + (i + 1) + " מתוך " + g.imgs.length + " מהגרסה העברית של " + g.he;
+    sheet.querySelectorAll(".thumbs button").forEach(function (b) { b.setAttribute("aria-current", String(b === t)); });
+  });
+  scrim.addEventListener("click", function () { location.hash = "catalog"; });
+  document.addEventListener("keydown", function (e) {
+    if (sheet.hidden) return;
+    if (e.key === "Escape") location.hash = "catalog";
+  });
+  window.addEventListener("hashchange", route);
+
+  render();
+  route();
+})();
+</script>
+
+</body></html>
